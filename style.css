@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #294332;
+  background: #eaf4e8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  place-items: center;
+  background: linear-gradient(145deg, #f3f8ef, #e1efdf);
+}
+
+.card {
+  width: min(100%, 520px);
+  padding: clamp(28px, 7vw, 48px);
+  border: 1px solid #d5e6d1;
+  border-radius: 24px;
+  background: #fbfdf9;
+  box-shadow: 0 16px 40px rgb(52 91 59 / 10%);
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: #668d6b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.7rem, 6vw, 2.25rem);
+}
+
+.description {
+  margin: 16px 0 28px;
+  color: #607466;
+  line-height: 1.8;
+}
+
+button {
+  min-height: 48px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 999px;
+  background: #6d9b72;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 160ms ease, transform 160ms ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  background: #587f5d;
+}
+
+button:focus-visible {
+  outline: 3px solid #a9cba7;
+  outline-offset: 3px;
+}
+
+.result {
+  min-height: 1.5em;
+  margin: 20px 0 0;
+  color: #58745d;
+  line-height: 1.6;
+}
